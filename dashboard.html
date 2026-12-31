@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - Remaja Masjid Pahlawan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="theme.css">
+</head>
+
+<body data-menu="dashboard">
+
+<div class="background"></div>
+
+<main class="page">
+
+<header class="topbar">
+
+<div class="brand">
+<img src="logo.jpg" alt="Logo Remaja Masjid">
+<div>
+<h3>Remaja Masjid Pahlawan</h3>
+<p>Ujong Kuta • Gampong Darat</p>
+</div>
+</div>
+
+<button class="logout" id="logout">Keluar ↗</button>
+
+</header>
+
+<section class="welcome-box">
+<small>PORTAL ANGGOTA</small>
+<h1>Assalamu'alaikum!</h1>
+<p>
+Selamat datang kembali,
+<b id="memberName">Anggota</b>.<br>
+Mari tumbuh dan berkontribusi bersama.
+</p>
+<div class="gold-line"></div>
+</section>
+
+<h2 class="section-title">Menu Utama</h2>
+
+<section class="menu-grid">
+<a class="menu-card" href="absensi.html"><div class="menu-icon">◷</div><h3>Absensi</h3><p>Catat dan lihat kehadiran.</p></a>
+<a class="menu-card" href="informasi.html"><div class="menu-icon">▤</div><h3>Informasi</h3><p>Berita dan pengumuman.</p></a>
+<a class="menu-card" href="profil.html"><div class="menu-icon">♙</div><h3>Profil Saya</h3><p>Informasi keanggotaan.</p></a>
+<a class="menu-card" href="kegiatan.html"><div class="menu-icon">☆</div><h3>Kegiatan</h3><p>Agenda remaja masjid.</p></a>
+<a class="menu-card" href="struktur.html"><div class="menu-icon">♔</div><h3>Struktur Pengurus</h3><p>Jabatan, divisi, dan kontak.</p></a>
+<a class="menu-card" href="anggota.html" hidden><div class="menu-icon">♧</div><h3>Data Anggota</h3><p>Atur jabatan anggota.</p></a>
+</section>
+
+<p id="status" role="status"></p>
+<footer class="footer">
+REMAJA MASJID PAHLAWAN • UJONG KUTA
+</footer>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="supabase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

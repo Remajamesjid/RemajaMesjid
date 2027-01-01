@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Struktur Pengurus - Remaja Masjid</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="theme.css">
+</head>
+
+<body data-menu="struktur">
+<main class="page">
+<header class="atas"><img src="logo.jpg" alt="Logo"><div><h1>Struktur Pengurus</h1><a href="dashboard.html">← Dasbor</a></div></header>
+<section class="kartu kepala"><h2>Remaja Masjid Pahlawan</h2><div id="periode"></div>
+<input id="cari" type="search" placeholder="Cari nama"><select id="saring" aria-label="Saring divisi"></select></section>
+<div id="bagan"></div>
+<form class="kartu" id="formAtur" hidden><h2>Atur jabatan</h2>
+<select id="sOrang" required aria-label="Anggota"></select><select id="sJabatan" aria-label="Jabatan"></select>
+<select id="sDivisi" aria-label="Divisi"></select><input id="sLain" placeholder="Nama divisi baru" hidden>
+<button type="submit" class="aksi">Simpan jabatan</button></form>
+<form class="kartu" id="formPeriode" hidden><h2>Periode kepengurusan</h2>
+<input id="sPeriode" placeholder="Contoh: 2027–2028"><button type="submit" class="aksi">Simpan periode</button></form>
+<p id="status" role="status"></p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="supabase.js"></script>
+<script src="struktur.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

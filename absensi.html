@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Absensi - Remaja Masjid</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+
+<body data-menu="absensi">
+<main class="page">
+<header class="atas"><img src="logo.jpg" alt="Logo"><div><h1>Absensi</h1><a href="dashboard.html">← Dasbor</a></div></header>
+<section class="kartu"><div class="jam" id="jam"></div><div class="kecil" id="tanggal"></div><div class="kecil" id="keadaan"></div></section>
+<section class="kartu" id="kartuAbsen" hidden>
+<p id="sudah" hidden>Anda telah absen hari ini. Terima kasih.</p>
+<div id="formAbsen"><h2>Absen hari ini</h2>
+<div class="pilih"><button class="aksi" id="hadir">Hadir</button><button class="aksi" id="bScan">Scan QR</button></div>
+<div id="kamera"></div>
+<select id="jenis"><option value="izin">Izin</option><option value="sakit">Sakit</option></select>
+<textarea id="alasan" rows="2" placeholder="Alasan izin atau sakit"></textarea>
+<button class="aksi" id="kirim">Kirim izin / sakit</button></div></section>
+<section class="kartu" id="kartuLokasi" hidden><h2>Lokasi absen</h2>
+<div id="peta"></div><div class="kecil" id="jarak"></div>
+<a class="aksi" id="arah" target="_blank" rel="noopener" hidden>Petunjuk arah</a></section>
+<section class="kartu" id="panelAdmin" hidden><h2>Pengaturan absen</h2>
+<select id="mode"><option value="tutup">Ditutup</option><option value="buka">Dibuka sekarang</option><option value="otomatis">Otomatis sesuai jam</option></select>
+<label>Jam buka (WIB)<input id="jamBuka" type="time"></label><label>Jam tutup (WIB)<input id="jamTutup" type="time"></label>
+<input id="lat" type="number" step="any" placeholder="Latitude (kosong = bebas lokasi)"><input id="lng" type="number" step="any" placeholder="Longitude">
+<label>Radius (meter)<input id="radius" type="number" min="20"></label>
+<div class="pilih"><button class="aksi" id="lokasiku">Pakai lokasi saya</button><button class="aksi" id="simpanAtur">Simpan</button></div>
+<button class="aksi" id="bQr">Tampilkan QR hari ini</button><canvas id="qr" width="600" height="600" hidden></canvas></section>
+<section class="kartu"><h2 id="judulRiwayat">Riwayat</h2><div class="gulung" id="riwayat"></div></section>
+<section class="kartu" id="panelRekap" hidden><h2>Rekap mingguan</h2>
+<input id="minggu" type="date" aria-label="Pilih tanggal dalam minggu"><button class="aksi" id="simpanRekap">Simpan rekap</button><div id="daftarRekap"></div></section>
+</main>
+<p id="status" role="status" onclick="this.textContent=''"></p>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="supabase.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html5-qrcode/2.3.8/html5-qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="absen.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

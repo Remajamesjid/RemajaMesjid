@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profil Saya - Remaja Masjid</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="theme.css">
+</head>
+
+<body data-menu="profil">
+<main class="page">
+<header class="atas"><img src="logo.jpg" alt="Logo"><div><h1>Profil Saya</h1><a href="dashboard.html">← Dasbor</a></div></header>
+<section class="kartu anggota">
+<img id="foto" alt="Foto profil" hidden><div id="tanpaFoto">♙</div>
+<h2 id="kNama"></h2><b id="kJabatan"></b><div id="kDivisi"></div><div id="kHp"></div>
+<small>Kartu Anggota • Remaja Masjid Pahlawan Ujong Kuta</small>
+<label class="aksi">Ganti foto<input id="fileFoto" type="file" accept="image/*" hidden></label>
+</section>
+<section class="kartu"><h2>Absensi <span id="bulan"></span></h2>
+<div class="angka"><div><b id="hadir">0</b>Hadir</div><div><b id="izin">0</b>Izin</div><div><b id="sakit">0</b>Sakit</div></div></section>
+<form class="kartu" id="formData"><h2>Edit data</h2>
+<label>Nama<input id="eNama" required minlength="2"></label>
+<label>Username<input id="eUser" required minlength="3" autocapitalize="none"></label>
+<label>Email<input id="eEmail" type="email"></label>
+<label>Tanggal lahir<input id="eLahir" type="date" required></label>
+<button type="submit" class="aksi">Simpan data</button></form>
+<section class="kartu" id="panelOtp" hidden><h2>Verifikasi no. HP</h2>
+<div class="kecil" id="otpInfo"></div>
+<input id="otp" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="6 digit kode">
+<div class="pilih"><button type="button" class="aksi" id="otpOk">Verifikasi</button><button type="button" class="aksi" id="otpBatal">Batal</button></div></section>
+<form class="kartu" id="formSandi"><h2>Ganti password</h2>
+<input id="lama" type="password" placeholder="Password lama" autocomplete="current-password" required>
+<input id="baru" type="password" placeholder="Password baru (min. 8 karakter)" minlength="8" autocomplete="new-password" required>
+<input id="ulang" type="password" placeholder="Ulangi password baru" autocomplete="new-password" required>
+<button type="submit" class="aksi">Ganti password</button></form>
+<p id="status" role="status"></p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="supabase.js"></script>
+<script src="profil.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

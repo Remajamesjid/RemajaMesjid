@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kegiatan - Remaja Masjid</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="theme.css">
+</head>
+
+<body data-menu="kegiatan">
+<main class="page">
+<header class="atas"><img src="logo.jpg" alt="Logo"><div><h1>Kegiatan</h1><a href="dashboard.html">← Dasbor</a></div></header>
+<section class="kartu mundur"><h2>Kegiatan terdekat</h2><div id="mundur"></div></section>
+<section class="kartu"><div class="pilih"><button type="button" class="aksi" id="mundurBulan">‹</button><b id="namaBulan"></b><button type="button" class="aksi" id="majuBulan">›</button></div>
+<div id="kalender"></div></section>
+<div id="isi"></div>
+<form id="formKeg" class="kartu" hidden><h2 id="judulForm">Tambah kegiatan</h2>
+<input id="kJudul" placeholder="Judul" required>
+<textarea id="kIsi" rows="3" placeholder="Keterangan" required></textarea>
+<label>Tanggal<input id="kTanggal" type="date" required></label><label>Jam<input id="kJam" type="time"></label>
+<input id="kTempat" placeholder="Tempat"><input id="kPj" placeholder="Penanggung jawab">
+<label>Foto atau poster<input id="kFoto" type="file" accept="image/*"></label>
+<label><input id="kMingguan" type="checkbox" style="width:auto"> Rutin tiap minggu</label>
+<button type="submit" class="aksi">Simpan</button> <button type="button" class="aksi" id="batalEdit" hidden>Batal edit</button></form>
+<p id="status" role="status"></p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="supabase.js"></script>
+<script src="kegiatan.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

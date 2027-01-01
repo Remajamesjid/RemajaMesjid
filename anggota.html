@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Anggota - Remaja Masjid</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="theme.css">
+</head>
+
+<body data-menu="anggota">
+<main class="page">
+<header class="atas"><img src="logo.jpg" alt="Logo"><div><h1>Data Anggota</h1><a href="dashboard.html">← Dasbor</a></div></header>
+<section class="kartu"><div class="angka"><div><b id="total">0</b>Anggota</div><div><b id="jAdmin">0</b>Admin</div><div><b id="jPengurus">0</b>Pengurus</div></div></section>
+<section class="kartu"><input id="cari" type="search" placeholder="Cari nama atau no. HP">
+<select id="fRole" aria-label="Saring role"><option value="">Semua role</option><option value="admin">Admin</option><option value="ketua">Ketua</option><option value="sekretaris">Sekretaris</option><option value="bendahara">Bendahara</option><option value="anggota">Anggota</option></select>
+<select id="fDivisi" aria-label="Saring divisi"></select><button type="button" class="aksi" id="unduh" hidden>Unduh Excel</button></section>
+<div id="daftar"></div>
+<p id="status" role="status"></p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="supabase.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="anggota.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
